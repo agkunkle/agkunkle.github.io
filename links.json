@@ -1,0 +1,7 @@
+{
+  "Learning modules": [
+    {"title": "Say the shot: camera language", "url": "https://agkunkle.github.io/learning-modules/camera_language/"},
+    {"title": "Oreo vs. the toothbrush: brushing a cat's teeth", "url": "https://agkunkle.github.io/learning-modules/cat_teeth_brushing/"},
+    {"title": "Linux ELF: from ARM64 file bytes to a running process", "url": "https://agkunkle.github.io/learning-modules/linux_elf/"}
+  ]
+}
